@@ -1,0 +1,27 @@
+{
+	"id": "9b93e72f-ea97-482c-81f2-5c442fb21001",
+	"values": [
+		{
+			"key": "base_url",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "username",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "password",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"name": "OnlineStoreAPI Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2026-03-15T06:55:41.559Z",
+	"_postman_exported_using": "Postman/12.1.4"
+}
